@@ -6,6 +6,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4500&pause=2500&color=58A6FF&center=true&vCenter=true&width=520&height=28&lines=Building+AI+Systems+·+End-to-End+ML+🚀;Deep+Learning+·+Computer+Vision+·+NLP;RAG+Pipelines+·+LLM+Fine-tuning;Open+to+Data+Science+%2F+AI-ML+roles+🟢)](https://git.io/typing-svg)
 
+<a href="https://hamzah-saiyed.me">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" height="25"/>
+</a>&nbsp;
 <a href="https://www.linkedin.com/in/saiyed-hamzah-8371a3285/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="25"/>
 </a>&nbsp;
